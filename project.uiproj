@@ -1,0 +1,6 @@
+{
+  "Name": "BTA01 Mock Assessment 1",
+  "ProjectType": "Process",
+  "Description": "We have emails with subjects containing “Invoice” or “Receipt”.\r\n\r\nNow fetch the data from attachement like sender email address, Invoice id, invoice Date, invoice Amount.\r\n\r\nSave all the attachement to a specific folder and must be seperated for each folder. and also generate a unique id for each invoices.\r\n\r\nNow send the email to the sender whose invoice value is greater than the 500. and must be saved in the BRE folder and if amount is less than the 500 then save in the Process folder.",
+  "MainFile": "Main.xaml"
+}
